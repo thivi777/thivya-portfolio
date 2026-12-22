@@ -29,6 +29,26 @@ const Projects = () => {
       githubLink: '#', // Add actual link when available
     },
     {
+      title: 'Kailash Homemade Products',
+      subtitle: 'Homemade Products E-Commerce Platform',
+      description: 'An e-commerce project for showcasing and selling Kailash homemade products, with a product catalogue and tools to support online orders and store operations.',
+      features: [
+        'Product catalogue with filtering',
+        'Shopping cart and checkout flow',
+        'Secure payment integration',
+        'Order tracking and management',
+        'Admin dashboard',
+        'Inventory management',
+        'Customer notifications',
+        'WhatsApp customer support',
+      ],
+      technologies: ['React', 'Node.js', 'Express', 'MongoDB'],
+      icon: <ShoppingCart className="w-6 h-6" />,
+      gradient: 'from-orange-500 to-red-500',
+      demoLink: '#', // Add actual link when available
+      githubLink: '#', // Add actual link when available
+    },
+    {
       title: 'Portfolio Website',
       subtitle: 'Personal Projects and Achievements',
       description: 'A personal portfolio built with React and Tailwind CSS to present projects, achievements, education, skills, and professional experience.',
@@ -59,8 +79,8 @@ const Projects = () => {
         'UI/UX coursework',
       ],
       technologies: ['MERN Stack', 'REST APIs', 'Figma', 'Agile'],
-      icon: <ShoppingCart className="w-6 h-6" />,
-      gradient: 'from-orange-500 to-red-500',
+      icon: <Heart className="w-6 h-6" />,
+      gradient: 'from-lavender-500 to-purple-500',
       demoLink: '#', // Add actual link when available
       githubLink: '#', // Add actual link when available
     },
