@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { useInView } from 'framer-motion'
 import { useRef } from 'react'
-import { Code, Server, Database, Wrench } from 'lucide-react'
+import { Code, Server, Database, Wrench, Download } from 'lucide-react'
 
 const Skills = () => {
   const ref = useRef(null)
@@ -119,6 +119,16 @@ const Skills = () => {
           <p className="text-gray-600 dark:text-gray-400 italic">
             Continuously learning and exploring new technologies to stay at the forefront of web development
           </p>
+          <motion.a
+            href="/cv.pdf"
+            download
+            className="btn-primary inline-flex items-center gap-2 mt-6"
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+          >
+            Download CV
+            <Download size={20} />
+          </motion.a>
         </motion.div>
       </motion.div>
     </section>
