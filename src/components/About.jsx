@@ -45,7 +45,7 @@ const About = () => {
     {
       icon: <Target className="w-8 h-8" />,
       title: 'Career Goal',
-      description: 'Aspiring to become a professional Software Engineer',
+      description: 'Contributing to impactful digital solutions through continuous learning',
     },
   ]
 
@@ -70,21 +70,18 @@ const About = () => {
           {/* Text Content */}
           <motion.div variants={itemVariants} className="space-y-6">
             <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-              I'm a passionate <span className="font-semibold text-lavender-600 dark:text-lavender-400">computer science student</span> and aspiring{' '}
-              <span className="font-semibold text-purple-600 dark:text-purple-400">full-stack developer</span> with a strong interest in web development, 
-              software engineering, and modern technologies.
+              I'm a motivated <span className="font-semibold text-lavender-600 dark:text-lavender-400">software engineering student</span> and aspiring{' '}
+              <span className="font-semibold text-purple-600 dark:text-purple-400">full-stack developer</span> with a strong foundation in MERN stack development, UI/UX design, and agile collaboration.
             </p>
             
             <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-              I enjoy building <span className="font-semibold">responsive, user-friendly applications</span> that solve real problems, 
-              including e-commerce platforms, AI-powered applications, and interactive websites. 
-              Every project is an opportunity to learn something new and push the boundaries of what's possible with code.
+              I enjoy building <span className="font-semibold">responsive, user-friendly applications</span> that solve real problems, including the Sentira wellness app with AI-assisted emotional analysis and stress prediction.
+              My work emphasizes privacy, secure data handling, and personalized experiences.
             </p>
             
             <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-              I'm always learning and sharpening my <span className="font-semibold text-pink-600 dark:text-pink-400">problem-solving skills</span>, 
-              staying up-to-date with the latest technologies and best practices in web development. 
-              My goal is to become a professional Software Engineer and contribute to meaningful projects that make a difference.
+              I am continuously expanding my <span className="font-semibold text-pink-600 dark:text-pink-400">technical expertise</span> and collaborative skills,
+              from REST API integrations and database design to wireframing and team-based agile workflows.
             </p>
           </motion.div>
 

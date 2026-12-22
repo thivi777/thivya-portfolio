@@ -99,7 +99,7 @@ const Hero = () => {
             variants={itemVariants}
             className="text-xl md:text-2xl text-gray-700 dark:text-gray-300 mb-4"
           >
-            Computer Science Student | Full-Stack Developer
+            Software Engineering Student | Aspiring Full-Stack Developer
           </motion.p>
 
           <motion.p

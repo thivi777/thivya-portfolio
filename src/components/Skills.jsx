@@ -11,25 +11,25 @@ const Skills = () => {
     {
       title: 'Frontend',
       icon: <Code className="w-6 h-6" />,
-      skills: ['HTML', 'CSS', 'JavaScript', 'React', 'Next.js', 'Tailwind CSS'],
+      skills: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS', 'Responsive UI'],
       color: 'from-lavender-500 to-purple-500',
     },
     {
       title: 'Backend',
       icon: <Server className="w-6 h-6" />,
-      skills: ['Node.js', 'Express.js', 'REST APIs'],
+      skills: ['Node.js', 'Express.js', 'REST APIs', 'Secure Data Handling'],
       color: 'from-purple-500 to-pink-500',
     },
     {
       title: 'Database',
       icon: <Database className="w-6 h-6" />,
-      skills: ['MongoDB', 'MySQL'],
+      skills: ['MongoDB', 'MySQL', 'Data Modeling'],
       color: 'from-pink-500 to-lavender-500',
     },
     {
       title: 'Tools',
       icon: <Wrench className="w-6 h-6" />,
-      skills: ['Git', 'GitHub', 'Figma', 'Postman', 'Docker'],
+      skills: ['Git', 'GitHub', 'Figma', 'Postman', 'Docker', 'Canva', 'Google Workspace'],
       color: 'from-lavender-600 to-purple-600',
     },
   ]

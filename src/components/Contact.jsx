@@ -60,6 +60,13 @@ const Contact = () => {
 
   const contactInfo = [
     {
+      icon: <Phone className="w-6 h-6" />,
+      title: 'Phone',
+      value: '(077) 187-6046',
+      link: 'tel:+94771876046',
+      color: 'from-green-500 to-emerald-500',
+    },
+    {
       icon: <Mail className="w-6 h-6" />,
       title: 'Email',
       value: 's.thivya31@gmail.com',
@@ -290,7 +297,7 @@ const Contact = () => {
               </p>
               <div className="flex items-center gap-3 text-sm text-gray-600 dark:text-gray-400">
                 <MapPin size={18} className="text-lavender-600 dark:text-lavender-400" />
-                <span>Available for remote opportunities worldwide</span>
+                <span>Pannagam, Chulipuram, Jaffna, Sri Lanka</span>
               </div>
             </motion.div>
           </div>

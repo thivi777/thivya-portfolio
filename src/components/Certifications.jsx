@@ -20,30 +20,30 @@ const Certifications = () => {
     {
       icon: <Sparkles className="w-8 h-8" />,
       title: 'Prompt Engineering Certification',
-      issuer: 'Professional Training',
-      date: '2024',
+      issuer: 'Coursera',
+      date: 'Completed',
       description: 'Advanced certification in AI prompt engineering and working with large language models.',
       skills: ['AI/ML', 'Prompt Engineering', 'LLM Integration', 'GPT Models'],
       color: 'from-lavender-500 to-purple-500',
     },
     {
       icon: <Trophy className="w-8 h-8" />,
-      title: 'Full-Stack Development',
-      issuer: 'Professional Training',
-      date: '2023',
-      description: 'Comprehensive training in modern full-stack web development with MERN stack.',
-      skills: ['React', 'Node.js', 'Express', 'MongoDB'],
+      title: 'Diploma in English',
+      issuer: 'Academy of Literature & Communication Skills',
+      date: 'Completed',
+      description: 'Advanced proficiency in the English language and professional communication.',
+      skills: ['English', 'Communication', 'Presentation', 'Writing'],
       color: 'from-purple-500 to-pink-500',
     },
   ]
 
   const achievements = [
-    'Successfully completed 3+ major full-stack projects',
-    'Built and deployed production-ready applications',
-    'Proficient in modern web development technologies',
-    'Strong problem-solving and debugging skills',
-    'Experienced in agile development methodologies',
-    'Active contributor to open-source projects',
+    'Prime Minister Award - Girl Guide (SLGGA)',
+    'Winner - English Day Competition',
+    'Public Speaking Training - American Corner Jaffna',
+    'MongoDB University Certification',
+    'Prompt Engineering Certification - Coursera',
+    'Diploma in English - Academy of Literature & Communication Skills',
   ]
 
   const containerVariants = {
